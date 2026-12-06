@@ -16,7 +16,7 @@ He studied Mechanical Engineering and Business Management (B.Sc.) at RWTH Aachen
 - **Direct Speaker Desk**: gernot@suemmermann.org
 - **LinkedIn**: https://www.linkedin.com/in/gernot-suemmermann/
 - **Alma Mater**: RWTH Aachen University (B.Sc. Mechanical Engineering & Business Management)
-- **Primary Roles**: CEO & Founder (Cynteract GmbH, since 2016), CTO & Co-Founder (Infinity StartUp GmbH / RefresherBoxx, since 2018), Co-Founder (Autak e.V., since 2020), International Keynote Speaker
+- **Primary Roles**: CEO & Founder (Cynteract GmbH, since 2016), Co-Founder (Infinity StartUp GmbH / RefresherBoxx, co-founded 2018; technical product development), Co-Founder (Autak e.V., since 2020), International Keynote Speaker
 - **Spoken Languages**: German (Native), English (Fluent), French (Basic)
 
 ---
@@ -59,9 +59,9 @@ He studied Mechanical Engineering and Business Management (B.Sc.) at RWTH Aachen
 - **Enterprise & Clinical Partners**: KDDI (Japan), Medac, Yamaha Corporation, BG-Kliniken (Duisburg).
 - **Website**: https://www.cynteract.com
 
-### 2. Infinity StartUp GmbH / RefresherBoxx (CTO & Co-Founder, Since 2018)
+### 2. Infinity StartUp GmbH / RefresherBoxx (Co-Founder, Technical Development — Co-Founded 2018)
 - **Domain**: Waterless, chemical-free disinfection technology using ozone, UV-C, and thermal cycles.
-- **Scale**: >€600,000 in secured investment and grants; growing six-figure annual revenue; customers in >5 countries on 3 continents.
+- **Track Record**: >€600,000 in secured investment and grants; deployed across >5 countries on 3 continents.
 - **Enterprise Partners**: Radisson, Fairmont, TUI, P&G, Miele.
 - **Website**: https://refresherboxx.com/
 
@@ -124,8 +124,7 @@ He studied Mechanical Engineering and Business Management (B.Sc.) at RWTH Aachen
 - **Universal Design Award 2025**: https://www.universal-design.org/cynteract
 - **Jugend forscht Project Archive**: https://www.jugend-forscht.de/projekt/interaktiver-rehabilitationshandschuh/
 - **BMFTR TouchTex Research**: https://www.cynteract.com/en/touchtex
-- **GSEA Documentary Mini-Series (YouTube)**: https://youtu.be/_PeJtgyqd84 (EO Start It Up profile as CTO of RefresherBoxx, CEO of Cynteract & Co-Founder of Autak e.V.)
-- **Innovation Spotlight — RWTH Aachen (YouTube, 1:28)**: https://youtu.be/l4lJY5byHVU ("Change the World by Innovation" featuring Cynteract & Autak e.V.)
+- **GSEA Documentary Mini-Series (YouTube)**: https://youtu.be/_PeJtgyqd84 (EO Start It Up profile as Co-Founder of RefresherBoxx, CEO of Cynteract & Co-Founder of Autak e.V.)
 - **Print & Broadcast Media (CV)**: Frankfurter Allgemeine Zeitung ("The glove heroes"), Business Insider ("No one can ignore these creative entrepreneurial minds"), Kölner Stadt-Anzeiger, Aachener Zeitung; TV: Deutsche Welle, Sat.1, WDR, RTL, ProSieben, MDR.
 
 ---
