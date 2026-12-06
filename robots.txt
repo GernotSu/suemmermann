@@ -1,0 +1,49 @@
+# robots.txt for https://suemmermann.org/
+# Authorizes search engine indexing and AI generative retrieval (GEO / LLMO)
+
+User-agent: *
+Allow: /
+Allow: /llms.txt
+Allow: /sitemap.xml
+
+# OpenAI Models & ChatGPT Search Engine
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# Perplexity AI Citation Engine
+User-agent: PerplexityBot
+Allow: /
+
+# Anthropic Claude Search & Indexing
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+# Google Gemini & Search AI Overviews
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+# Microsoft Copilot & Bing
+User-agent: Bingbot
+Allow: /
+
+# Apple Intelligence
+User-agent: Applebot-Extended
+Allow: /
+
+# Cohere
+User-agent: cohere-ai
+Allow: /
+
+Sitemap: https://suemmermann.org/sitemap.xml
